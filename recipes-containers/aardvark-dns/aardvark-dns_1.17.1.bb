@@ -4,7 +4,7 @@ HOMEPAGE = "https://github.com/containers/aardvark-dns"
 LICENSE = "Apache-2.0"
 LIC_FILES_CHKSUM = "file://LICENSE;md5=86d3f3a95c324c9479bd8986968f4327"
 
-SRCREV = "d9d17d4fe9d0a43512f6203042543deb3431a1bb"
+SRCREV = "880f6903d2259ce0049daed0985ae694f2c1b0ac"
 
 # It is possible to fetch the source using the crate fetcher instead:
 #SRC_URI = "crate://crates.io/${BPN}/${PV}"
